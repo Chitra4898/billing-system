@@ -1,13 +1,13 @@
 import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
-import connectDB from "./config/db.js";
+import connectDB from "./config/db.js"; 
 
 import productRoutes from "./routes/productRoutes.js";
 import billRoutes from "./routes/billRoutes.js";
 
 dotenv.config();
-connectDB();
+connectDB(); 
 
 const app = express();
 
